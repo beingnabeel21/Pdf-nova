@@ -1,0 +1,11 @@
+import fs from 'fs';
+const filePath = 'src/app/pages/ToolPage.tsx';
+let content = fs.readFileSync(filePath, 'utf8');
+const lines = content.split('\n');
+const line = lines[2100];
+console.log('Before:', JSON.stringify(line));
+lines[2100] = line.replace('border: "1px solid ${border}",', 'border: `1px solid ${border}`,');
+console.log('After:', JSON.stringify(lines[2100]));
+content = lines.join('\n');
+fs.writeFileSync(filePath, content);
+console.log('Done');

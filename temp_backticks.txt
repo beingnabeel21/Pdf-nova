@@ -1,0 +1,14 @@
+5630: borderRadius: "12px", border: ` 1px solid ${ border } `,
+5638: padding: "8px 14px", borderBottom: ` 1px solid ${ border } `
+5657: borderBottom: i < 2 ? `1px solid ${ border } ` : "none"
+5698: border: ` 1px solid ${ darkMode ? "rgba(245,158,11,0.22)" : "#FDE68A" } `,
+5709: border: `1px solid ${ border } `, fontFamily: "monospace"
+5736: ? `- ${ ((((window as any)._backendOriginalSize ?? file.size) - compressedSize) / ((window as any)._backendOriginalSize ?? file.size) * 100).toFixed(1) }% `
+5764: border: `1.5px solid ${ color } 40`,
+5765: background: darkMode ? `${ color } 0A` : `${ color }07`,
+5770: e.currentTarget.style.background = darkMode ? `${ color } 18` : `${ color } 12`;
+5771: e.currentTarget.style.borderColor = `${ color } 70`;
+5774: e.currentTarget.style.background = darkMode ? `${ color } 0A` : `${ color }07`;
+5775: e.currentTarget.style.borderColor = `${ color } 40`;
+5796: whileHover={{ scale: 1.02, boxShadow: `0 12px 32px ${ color } 44` }}
+5800: background: `linear - gradient(135deg, ${ color }, #7C3AED)`,

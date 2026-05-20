@@ -1,0 +1,20 @@
+                      </div >
+
+  <motion.button
+    whileHover={{ scale: 1.02, boxShadow: `0 12px 30px ${color}44` }}
+    whileTap={{ scale: 0.98 }}
+    onClick={() => processDocument(file)}
+    style={{
+      width: "100%", padding: "18px", borderRadius: "16px",
+      background: `linear-gradient(135deg, ${color}, #F59E0B)`,
+      color: "white", border: "none",
+      fontWeight: 800, fontSize: "16px", cursor: "pointer",
+      display: "flex", alignItems: "center", justifyContent: "center", gap: "12px",
+      boxShadow: `0 8px 24px ${color}33`,
+        transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+    }}
+  >
+    <Type size={20} />
+    Convert to Word (.docx)
+  </motion.button>
+  </motion.div >
